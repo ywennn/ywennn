@@ -6,9 +6,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="https://www.upwork.com/freelancers/YOUR-UPWORK"><img src="https://img.shields.io/badge/Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white"></a>
-  <a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/muhammad-robit-zainul-haq-4b9b12307"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+
+  <a href="mailto:muhammadrobitzainulhaq@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
 
 ---
@@ -19,7 +19,6 @@
 - 🔬 Researching **Saga Orchestration Pattern with RabbitMQ** for fault tolerance & data consistency in microservices — case study: a freelance marketplace platform
 - 💼 Freelance backend developer on **Upwork**, specializing in **Node.js, Express, and PostgreSQL**
 - 🧩 Contributing to **portal-fmikom**, a Laravel + Vue 3 + Inertia.js alumni tracer study portal
-- 🔧 Also into **IoT & embedded systems** — built an ESP32-based voice assistant with real-time speech pipelines
 - 📚 Always learning — currently sharpening data structures & algorithms through LeetCode
 
 ---
@@ -58,7 +57,6 @@
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white">
   <img src="https://img.shields.io/badge/Meilisearch-FF5CAA?style=flat-square&logo=meilisearch&logoColor=white">
-  <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white">
 </p>
 
 ---
@@ -76,8 +74,8 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&theme=default&hide_border=true" height="165">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR-USERNAME&hide_border=true" height="165">
+  <img src="https://github-readme-stats.vercel.app/api?username=ywennn&show_icons=true&theme=default&hide_border=true" height="165">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ywennnE&hide_border=true" height="165">
 </p>
 
 <p align="center">
